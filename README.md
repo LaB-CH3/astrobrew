@@ -8,11 +8,11 @@ Astrobrew is a free and open-source elegant landing page for Micro SaaS products
 
 ### Live demo
 
-(https://brew.indiebold.com/)
+(https://gentle-liger-f28974.netlify.app)
 
 ### Upgrade to Astrobrew Pro version
 
-(https://brewpro.indiebold.com/)
+(https://astrobrewpro.netlify.app)
 
 ## 🚀 Project Structure
 
